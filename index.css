@@ -1,0 +1,63 @@
+body {
+    background-image: url("darkStars.avif");
+    background-size: cover;
+    font-family: Roboto, BlinkMacSystemFont, -apple-system,  'Segoe UI',  Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: darkgray;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: darkgray;
+}
+
+p {
+    color: darkgrey;
+}
+
+div {
+    max-width: 320px;
+    max-height: max-content;
+    border: 5px darkgrey solid;
+    border-radius: 20px;
+    margin: 0 auto;
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: darkgreen;
+}
+
+#save-btn {
+    background: rgb(60, 60, 60);
+}
+
+#special-btn {
+    background: darkred;
+    color: black;
+}
+
+#special-el {
+    text-align: left;
+    margin-left: 10px;
+    margin-top: 100px;
+    color: crimson;
+}
